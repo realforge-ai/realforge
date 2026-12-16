@@ -13,6 +13,7 @@ Agentes de IA especialistas para pequenos negócios brasileiros.
 | Comida de Rua & Marmitas | marmitas e comida de rua | R$ 57 |
 | Copiloto de Recepção de Clínicas | clínicas e consultórios | R$ 87 |
 | Copiloto do Corretor | corretores de imóveis | R$ 87 |
+| Produtor do Criador | criadores de conteúdo (UGC/publi, YouTube longo, podcast) | R$ 57 |
 | Agente Sob Medida | o seu nicho | sob consulta |
 
 Loja: https://realforge.pages.dev · Guia: https://realforge.pages.dev/guia-instalacao/ · Telegram @realforge_bot
