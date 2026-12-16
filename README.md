@@ -9,7 +9,7 @@ Agentes de IA especialistas para pequenos negócios brasileiros.
 | Copiloto de Vendas | quem vende pelo WhatsApp | R$ 87 |
 | Organizador MEI | MEI e autônomos | R$ 67 |
 | Operador TikTok Shop | afiliados e lojas TikTok | R$ 57 |
-| Copiloto do Entregador | motoboys e motoristas de app | R$ 47 |
+| Copiloto do Motorista | entregadores e motoristas de app (moto e carro) | R$ 47 |
 | Comida de Rua & Marmitas | marmitas e comida de rua | R$ 57 |
 | Copiloto de Recepção de Clínicas | clínicas e consultórios | R$ 87 |
 | Copiloto do Corretor | corretores de imóveis | R$ 87 |
